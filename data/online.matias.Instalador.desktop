@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Instalador
+Comment=Instala, actualiza y desinstala programas
+Exec="@DIR@/instalador.py" %F
+Icon=system-software-install
+Terminal=false
+Categories=System;
+MimeType=application/vnd.debian.binary-package;application/x-deb;application/vnd.snap;application/vnd.appimage;application/x-iso9660-appimage;application/vnd.flatpak;application/vnd.flatpak.ref;application/x-rpm;application/x-redhat-package-manager;application/x-run-installer;application/x-shellscript;application/zip;application/x-compressed-tar;application/x-xz-compressed-tar;application/x-bzip2-compressed-tar;application/x-bzip-compressed-tar;application/x-tar;
